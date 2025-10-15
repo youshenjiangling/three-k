@@ -1,0 +1,11 @@
+name = "three-k"
+main = "_worker.js"
+compatibility_date = "2023-05-26"
+# node_compat = true
+workers_dev = true
+
+[vars]
+# PROXYIP = "211.230.110.231:50008"
+UUID = "cc59dffd-da45-4649-8162-d1d5025e8ae3"
+# SOCKS5 = "127.0.0.1:1080"
+# SOCKS5_RELAY = "true"
